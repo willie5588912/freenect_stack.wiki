@@ -15,3 +15,9 @@ rosdep install --from-paths freenect_stack
 cd ..
 catkin_make -j8
 ```
+
+### Run
+Plug in your kinect, and run:
+```
+roslaunch freenect_launch freenect.launch
+```
